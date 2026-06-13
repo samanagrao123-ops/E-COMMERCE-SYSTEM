@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>E-Commerce Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>E-Commerce Management System</h1>
+
+<div class="container">
+
+    <h2>Add Product</h2>
+
+    <input type="number" id="pid" placeholder="Product ID">
+    <input type="text" id="pname" placeholder="Product Name">
+    <input type="number" id="price" placeholder="Price">
+    <input type="number" id="stock" placeholder="Stock">
+
+    <button onclick="addProduct()">Insert Product</button>
+
+    <hr>
+
+    <h2>Place Order</h2>
+
+    <input type="number" id="orderId" placeholder="Order ID">
+    <input type="number" id="productId" placeholder="Product ID">
+    <input type="number" id="quantity" placeholder="Quantity">
+
+    <button onclick="placeOrder()">Place Order</button>
+
+    <hr>
+
+    <h2>Product Records</h2>
+
+    <button onclick="displayProducts()">Display Products</button>
+
+    <table>
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Price</th>
+                <th>Stock</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+
+        <tbody id="productTable"></tbody>
+    </table>
+
+    <hr>
+
+    <h2>Stored Procedure Simulation</h2>
+
+    <button onclick="generateBill()">Generate Sales Report</button>
+
+    <div id="report"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
